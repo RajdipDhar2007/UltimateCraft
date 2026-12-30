@@ -4,6 +4,8 @@
 
 ### Punch a tree. Survive the night. Raid a lost city.<br>Slay a cosmic tyrant. Ascend to the Sift.
 
+<a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="docs/art/download.svg" width="330" alt="Download for Windows. Free: unzip and run the .exe"></a>
+
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="https://img.shields.io/github/v/release/RajdipDhar2007/UltimateCraft?style=for-the-badge&label=DOWNLOAD%20LATEST&color=ffd84a&labelColor=1b1538&logo=github" alt="Download the latest release"></a>
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/stargazers"><img src="https://img.shields.io/github/stars/RajdipDhar2007/UltimateCraft?style=for-the-badge&logo=github&color=ffd84a&labelColor=1b1538" alt="Stars"></a>
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/releases"><img src="https://img.shields.io/github/downloads/RajdipDhar2007/UltimateCraft/total?style=for-the-badge&color=3fb950&labelColor=1b1538&label=DOWNLOADS" alt="Downloads"></a>
