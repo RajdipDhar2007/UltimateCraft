@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="docs/images/banner.svg" alt="UltimateCraft - build, explore, survive, ascend - made by RAJDIP DHAR" width="100%">
+<a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/hero-still.webp"><img src="docs/art/hero.webp" width="100%" alt="UltimateCraft: the title built block by block from the game's own dirt, stone and ore textures, over a lake with trees, torches and a sheep"></picture></a>
 
-<img src="docs/images/tagline.svg" alt="Punch a tree. Survive the night. Raid a lost city. Slay a cosmic tyrant. Ascend to the Sift." width="100%">
-
-<br>
+### Punch a tree. Survive the night. Raid a lost city.<br>Slay a cosmic tyrant. Ascend to the Sift.
 
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="https://img.shields.io/github/v/release/RajdipDhar2007/UltimateCraft?style=for-the-badge&label=DOWNLOAD%20LATEST&color=ffd84a&labelColor=1b1538&logo=github" alt="Download the latest release"></a>
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/stargazers"><img src="https://img.shields.io/github/stars/RajdipDhar2007/UltimateCraft?style=for-the-badge&logo=github&color=ffd84a&labelColor=1b1538" alt="Stars"></a>
@@ -17,8 +15,6 @@
 [![sounds](https://img.shields.io/badge/sounds-171%20real%20recordings-ff6b9d?style=for-the-badge&logo=audacity&logoColor=white)](tools/audio_src/CREDITS.md)
 [![license](https://img.shields.io/badge/license-source--available-58a6ff?style=for-the-badge)](LICENSE)
 
-<img src="docs/images/brand.svg" alt="A project by RAJDIP DHAR" width="420">
-
 ### The voxel survival sandbox with real animal voices, hand-built physics and its own epic story.
 
 **[📥 Download](#-download-and-play)** &nbsp;·&nbsp; **[🆕 What's new](#-whats-new-in-v510--the-alive-update)** &nbsp;·&nbsp; **[🔧 Requirements](#-system-requirements)** &nbsp;·&nbsp; **[🧭 The journey](#-the-journey)** &nbsp;·&nbsp; **[✨ Features](#-features)** &nbsp;·&nbsp; **[🎮 Controls](#-controls)** &nbsp;·&nbsp; **[🛠 Build](#-building-from-source)** &nbsp;·&nbsp; **[📚 Docs](#-documentation)**
@@ -29,9 +25,10 @@
 > decay), creatures that *sound* real, a story with a real ending — all in an **8 MB executable with no launcher and no internet**.
 > Download it, punch a tree, and see how far the road to the Sift takes you. 🌅
 
-<img src="docs/images/divider.svg" alt="" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A monitor standing in a world of blocks plays real UltimateCraft screenshots while a sheep hops past"></picture>
 
-## 🎯 Press Start
+<a name="-press-start"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-start-still.webp"><img src="docs/art/title-start.webp" width="100%" alt="Press start"></picture>
 
 UltimateCraft is a complete **open-world voxel survival game** written from scratch in C. Punch a tree, craft your first
 pickaxe, survive the night, raid caves for diamonds, wire up redstone machines, tame wolves, trade with villagers — then follow
@@ -61,9 +58,8 @@ blessings of the Luminaries in a heaven above the clouds.
 </tr>
 </table>
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 🆕 What's new in v5.1.0 — the *Alive* update
+<a name="-whats-new-in-v510--the-alive-update"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-new-still.webp"><img src="docs/art/title-new.webp" width="100%" alt="What's new: What's new in v5.1.0 the Alive update"></picture>
 
 This release is about **feel**: creatures that look and sound like what they are, blocks with real surface detail, and a world
 whose physics behave the way your instincts expect.
@@ -133,9 +129,8 @@ about once in 10–25 runs passed **60 out of 60 runs on a deliberately overload
 Every take of every sound is level-matched, DC-free and limited so that nothing clips — verified by measuring all 472 files.
 (The author could only measure, not listen: if a sound is off to *your* ears, please [open an issue](https://github.com/RajdipDhar2007/UltimateCraft/issues).)
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 🔧 System requirements
+<a name="-system-requirements"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-needs-still.webp"><img src="docs/art/title-needs.webp" width="100%" alt="Requirements: System requirements"></picture>
 
 <p align="center"><img src="docs/images/requirements.svg" width="100%" alt="System requirements. Minimum: Windows 10 64-bit, 2 cores at 2 GHz, 2 GB RAM, OpenGL 3.3 GPU, 100 MB disk. Recommended: Windows 11 or Linux, 4 cores at 3 GHz, 8 GB RAM, any dedicated GPU, SSD."></p>
 
@@ -176,18 +171,16 @@ Lower the **render distance** in *Options* to trade view range for speed and mem
 
 </details>
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 🧭 The journey
+<a name="-the-journey"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-journey-still.webp"><img src="docs/art/title-journey.webp" width="100%" alt="The journey"></picture>
 
 <p align="center"><img src="docs/images/overworld.jpg" width="80%" alt="Overworld"></p>
 
 <p align="center"><img src="docs/images/cast.jpg" width="80%" alt="Creatures of UltimateCraft"><br>
 <sub>Some of UltimateCraft's own creatures: Luminaries, the Keeper, souls, sentinels, drifters and crawlers</sub></p>
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## ✨ Features
+<a name="-features"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-features-still.webp"><img src="docs/art/title-features.webp" width="100%" alt="Features"></picture>
 
 <details open>
 <summary><b>🌍 World & survival</b></summary>
@@ -245,9 +238,8 @@ Lower the **render distance** in *Options* to trade view range for speed and mem
 </tr>
 </table>
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 🧬 How it is made
+<a name="-how-it-is-made"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-made-still.webp"><img src="docs/art/title-made.webp" width="100%" alt="How it's made: How it is made"></picture>
 
 | What                                            | Made by                                                                                                                                                      |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -262,9 +254,8 @@ plus generated content tables. Want to change a creature's colour, add a block o
 recipe away — see [docs/MODDING.md](docs/MODDING.md). If the `res/audio` folder is missing, the game falls back to a built-in
 synthesiser and still runs.
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 📥 Download and play
+<a name="-download-and-play"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-download-still.webp"><img src="docs/art/title-download.webp" width="100%" alt="Download: Download and play"></picture>
 
 **Windows:** download `UltimateCraft-windows` (portable folder) or the installer from the [Releases](https://github.com/RajdipDhar2007/UltimateCraft/releases) page — or from
 the latest successful run under the **Actions** tab (*Artifacts*). Unzip and run `ultimatecraft.exe`.
@@ -283,7 +274,8 @@ Your worlds are stored in `saves/`, backups in `backups/`, screenshots (F2) in `
 
 The full player manual is in [docs/MANUAL.md](docs/MANUAL.md).
 
-## 🎮 Controls
+<a name="-controls"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-controls-still.webp"><img src="docs/art/title-controls.webp" width="100%" alt="Controls"></picture>
 
 | Action                                        | Keyboard / mouse                                 | Controller            |
 | --------------------------------------------- | ------------------------------------------------ | --------------------- |
@@ -298,7 +290,8 @@ The full player manual is in [docs/MANUAL.md](docs/MANUAL.md).
 
 Every key can be changed in **Options → Controls & Accessibility**.
 
-## 🛠 Building from source
+<a name="-building-from-source"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-build-still.webp"><img src="docs/art/title-build.webp" width="100%" alt="Build it: Building from source"></picture>
 
 You need a C11 compiler and `make`. Everything else (GLFW, glad, cglm, stb_image, stb_vorbis, noise1234) is bundled in `lib/`.
 
@@ -341,7 +334,8 @@ Scripted runs use virtual time and a fixed random seed, so results are identical
 Export every sound with `./ultimatecraft --export-sounds out/` and render the sound lab with
 `python tools/sound_lab.py out docs/images/sound_lab.jpg`.
 
-## 📚 Documentation
+<a name="-documentation"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-docs-still.webp"><img src="docs/art/title-docs.webp" width="100%" alt="The guides: Documentation"></picture>
 
 | Document                                                       | Contents                                                               |
 | -------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -355,9 +349,8 @@ Export every sound with `./ultimatecraft --export-sounds out/` and render the so
 | [tools/audio_src/CREDITS.md](tools/audio_src/CREDITS.md)        | **Sound credits** — every recording and its author              |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) | How to help · how to report problems                                  |
 
-<img src="docs/images/divider.svg" alt="" width="100%">
-
-## 🖼 Gallery
+<a name="-gallery"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-gallery-still.webp"><img src="docs/art/title-gallery.webp" width="100%" alt="Gallery"></picture>
 
 <table>
 <tr>
@@ -382,7 +375,8 @@ Export every sound with `./ultimatecraft --export-sounds out/` and render the so
 </tr>
 </table>
 
-## 🤝 Contributing
+<a name="-contributing"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-join-still.webp"><img src="docs/art/title-join.webp" width="100%" alt="Join in: Contributing"></picture>
 
 Bug reports, translations, new creature voices and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please run
 the test scripts that touch your change, and add a script under `tests/` for new features. New languages only need a copy of
@@ -398,15 +392,13 @@ licences — see [tools/audio_src/CREDITS.md](tools/audio_src/CREDITS.md).
 
 <div align="center">
 
-<img src="docs/images/footer.svg" alt="Made by RAJDIP DHAR" width="100%">
-
-<a href="https://github.com/RajdipDhar2007/UltimateCraft/stargazers"><img src="docs/images/star.svg" alt="Star UltimateCraft on GitHub" width="100%"></a>
+<a href="https://github.com/RajdipDhar2007/UltimateCraft/stargazers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/foot-still.webp"><img src="docs/art/foot.webp" width="100%" alt="Mine a star: gold and glowing blocks spell it out on a hillside at night, beside a turning star of blocks"></picture></a>
 
 ### If UltimateCraft made your day, **[⭐ star the repo](https://github.com/RajdipDhar2007/UltimateCraft/stargazers)**, tell a friend, and watch 👀 for the next update. 🚀
 
-<img src="docs/images/brand.svg" alt="A project by RAJDIP DHAR" width="420">
-
 **Built with ❤️ by RAJDIP DHAR**
+
+<sub>The films on this page are 3D scenes built and path traced in Blender for this README. The blocks wear the game's own textures and the monitor plays real in-game screenshots. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
 
 <sub>Copyright © 2026 RajdipDhar2007. UltimateCraft is an independent game; it is not affiliated with, endorsed or sponsored by
 Mojang Studios or Microsoft and contains none of their code, art, sounds or data.</sub>
