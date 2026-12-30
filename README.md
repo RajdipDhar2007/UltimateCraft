@@ -4,7 +4,7 @@
 
 ### Punch a tree. Survive the night. Raid a lost city.<br>Slay a cosmic tyrant. Ascend to the Sift.
 
-<a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="docs/art/download.svg" width="330" alt="Download for Windows. Free: unzip and run the .exe"></a>
+<a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="docs/art/download.svg" width="330" alt="Download for Windows. Free .exe installer, about 11 MB"></a>
 
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/releases/latest"><img src="https://img.shields.io/github/v/release/RajdipDhar2007/UltimateCraft?style=for-the-badge&label=DOWNLOAD%20LATEST&color=ffd84a&labelColor=1b1538&logo=github" alt="Download the latest release"></a>
 <a href="https://github.com/RajdipDhar2007/UltimateCraft/stargazers"><img src="https://img.shields.io/github/stars/RajdipDhar2007/UltimateCraft?style=for-the-badge&logo=github&color=ffd84a&labelColor=1b1538" alt="Stars"></a>
@@ -259,8 +259,8 @@ synthesiser and still runs.
 <a name="-download-and-play"></a>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-download-still.webp"><img src="docs/art/title-download.webp" width="100%" alt="Download: Download and play"></picture>
 
-**Windows:** download `UltimateCraft-windows` (portable folder) or the installer from the [Releases](https://github.com/RajdipDhar2007/UltimateCraft/releases) page — or from
-the latest successful run under the **Actions** tab (*Artifacts*). Unzip and run `ultimatecraft.exe`.
+**Windows:** download the installer, `UltimateCraft-Setup-<version>.exe`, from the [Releases](https://github.com/RajdipDhar2007/UltimateCraft/releases) page and run it. Prefer no installer?
+Take the `-windows.zip` instead, unzip it and run `ultimatecraft.exe`. The newest builds are under the **Actions** tab (*Artifacts*).
 **Linux / macOS:** download the matching package and run `./ultimatecraft`. The executable must stay next to its `res/` folder.
 Requirement: a graphics card with OpenGL 3.3 (see [System requirements](#-system-requirements)).
 
